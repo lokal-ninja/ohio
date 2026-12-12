@@ -1,6 +1,6 @@
 ---
-title: Norwich
+title: norwich
 url: /norwich/
-latitude: 39.977
-longitude: -81.826
+latitude: 39.974
+longitude: -81.849
 ---
