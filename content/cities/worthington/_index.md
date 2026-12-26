@@ -1,6 +1,6 @@
 ---
 title: Worthington
 url: /worthington/
-latitude: 40.108
-longitude: -83.019
+latitude: 40.109
+longitude: -83.018
 ---
